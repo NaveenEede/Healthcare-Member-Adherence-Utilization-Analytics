@@ -1,0 +1,121 @@
+provider_id,provider_name,specialty,county,network_tier
+P0001,Provider Group 1,Primary Care,Dallas,Standard
+P0002,Provider Group 2,Endocrinology,Travis,Standard
+P0003,Provider Group 3,Primary Care,Travis,Preferred
+P0004,Provider Group 4,Nephrology,Travis,Preferred
+P0005,Provider Group 5,Primary Care,Denton,Standard
+P0006,Provider Group 6,Primary Care,Collin,Standard
+P0007,Provider Group 7,Primary Care,Dallas,Standard
+P0008,Provider Group 8,Endocrinology,Travis,Preferred
+P0009,Provider Group 9,Primary Care,Travis,Out-of-Network
+P0010,Provider Group 10,Endocrinology,Harris,Preferred
+P0011,Provider Group 11,Cardiology,Bexar,Preferred
+P0012,Provider Group 12,Primary Care,Collin,Out-of-Network
+P0013,Provider Group 13,Primary Care,Bexar,Standard
+P0014,Provider Group 14,Endocrinology,Collin,Preferred
+P0015,Provider Group 15,Primary Care,Collin,Standard
+P0016,Provider Group 16,Pulmonology,Denton,Standard
+P0017,Provider Group 17,Primary Care,Harris,Preferred
+P0018,Provider Group 18,Cardiology,Harris,Standard
+P0019,Provider Group 19,Cardiology,Bexar,Preferred
+P0020,Provider Group 20,Cardiology,El Paso,Preferred
+P0021,Provider Group 21,Primary Care,Travis,Preferred
+P0022,Provider Group 22,Pulmonology,Denton,Standard
+P0023,Provider Group 23,Endocrinology,Harris,Preferred
+P0024,Provider Group 24,Primary Care,Collin,Standard
+P0025,Provider Group 25,Cardiology,Collin,Standard
+P0026,Provider Group 26,Cardiology,Bexar,Preferred
+P0027,Provider Group 27,Pulmonology,El Paso,Standard
+P0028,Provider Group 28,Pulmonology,Collin,Standard
+P0029,Provider Group 29,Primary Care,Harris,Standard
+P0030,Provider Group 30,Primary Care,Tarrant,Preferred
+P0031,Provider Group 31,Nephrology,Dallas,Preferred
+P0032,Provider Group 32,Primary Care,Tarrant,Standard
+P0033,Provider Group 33,Nephrology,Denton,Preferred
+P0034,Provider Group 34,Cardiology,Tarrant,Preferred
+P0035,Provider Group 35,Primary Care,El Paso,Standard
+P0036,Provider Group 36,Primary Care,El Paso,Preferred
+P0037,Provider Group 37,Primary Care,Travis,Out-of-Network
+P0038,Provider Group 38,Endocrinology,El Paso,Standard
+P0039,Provider Group 39,Primary Care,Bexar,Standard
+P0040,Provider Group 40,Primary Care,Tarrant,Standard
+P0041,Provider Group 41,Pulmonology,Travis,Standard
+P0042,Provider Group 42,Primary Care,Bexar,Standard
+P0043,Provider Group 43,Cardiology,Denton,Standard
+P0044,Provider Group 44,Primary Care,Tarrant,Preferred
+P0045,Provider Group 45,Primary Care,Dallas,Out-of-Network
+P0046,Provider Group 46,Primary Care,Harris,Standard
+P0047,Provider Group 47,Primary Care,Travis,Out-of-Network
+P0048,Provider Group 48,Primary Care,Denton,Standard
+P0049,Provider Group 49,Primary Care,Tarrant,Preferred
+P0050,Provider Group 50,Cardiology,Collin,Preferred
+P0051,Provider Group 51,Cardiology,Collin,Preferred
+P0052,Provider Group 52,Primary Care,Denton,Preferred
+P0053,Provider Group 53,Primary Care,Collin,Preferred
+P0054,Provider Group 54,Primary Care,Dallas,Standard
+P0055,Provider Group 55,Primary Care,Travis,Standard
+P0056,Provider Group 56,Primary Care,Tarrant,Preferred
+P0057,Provider Group 57,Pulmonology,Dallas,Standard
+P0058,Provider Group 58,Primary Care,Dallas,Preferred
+P0059,Provider Group 59,Primary Care,Harris,Standard
+P0060,Provider Group 60,Endocrinology,Tarrant,Out-of-Network
+P0061,Provider Group 61,Cardiology,Denton,Standard
+P0062,Provider Group 62,Nephrology,Collin,Preferred
+P0063,Provider Group 63,Primary Care,Travis,Standard
+P0064,Provider Group 64,Primary Care,Harris,Standard
+P0065,Provider Group 65,Primary Care,Dallas,Standard
+P0066,Provider Group 66,Primary Care,Collin,Out-of-Network
+P0067,Provider Group 67,Primary Care,Tarrant,Preferred
+P0068,Provider Group 68,Pulmonology,Dallas,Preferred
+P0069,Provider Group 69,Cardiology,Dallas,Preferred
+P0070,Provider Group 70,Primary Care,Tarrant,Standard
+P0071,Provider Group 71,Primary Care,Denton,Standard
+P0072,Provider Group 72,Pulmonology,Harris,Preferred
+P0073,Provider Group 73,Primary Care,El Paso,Preferred
+P0074,Provider Group 74,Pulmonology,Tarrant,Standard
+P0075,Provider Group 75,Endocrinology,Collin,Out-of-Network
+P0076,Provider Group 76,Nephrology,Collin,Preferred
+P0077,Provider Group 77,Pulmonology,El Paso,Preferred
+P0078,Provider Group 78,Primary Care,Dallas,Standard
+P0079,Provider Group 79,Endocrinology,Travis,Preferred
+P0080,Provider Group 80,Primary Care,Bexar,Standard
+P0081,Provider Group 81,Primary Care,Harris,Standard
+P0082,Provider Group 82,Primary Care,Denton,Standard
+P0083,Provider Group 83,Primary Care,Denton,Out-of-Network
+P0084,Provider Group 84,Primary Care,El Paso,Preferred
+P0085,Provider Group 85,Primary Care,El Paso,Standard
+P0086,Provider Group 86,Primary Care,Bexar,Out-of-Network
+P0087,Provider Group 87,Nephrology,Collin,Preferred
+P0088,Provider Group 88,Cardiology,Denton,Preferred
+P0089,Provider Group 89,Primary Care,Travis,Standard
+P0090,Provider Group 90,Primary Care,Collin,Standard
+P0091,Provider Group 91,Primary Care,El Paso,Preferred
+P0092,Provider Group 92,Cardiology,Harris,Preferred
+P0093,Provider Group 93,Endocrinology,El Paso,Standard
+P0094,Provider Group 94,Primary Care,Bexar,Preferred
+P0095,Provider Group 95,Cardiology,Dallas,Standard
+P0096,Provider Group 96,Cardiology,El Paso,Standard
+P0097,Provider Group 97,Primary Care,Travis,Standard
+P0098,Provider Group 98,Primary Care,Collin,Standard
+P0099,Provider Group 99,Endocrinology,Harris,Standard
+P0100,Provider Group 100,Cardiology,Bexar,Standard
+P0101,Provider Group 101,Primary Care,Collin,Preferred
+P0102,Provider Group 102,Primary Care,Tarrant,Standard
+P0103,Provider Group 103,Cardiology,Collin,Standard
+P0104,Provider Group 104,Primary Care,Harris,Standard
+P0105,Provider Group 105,Endocrinology,Denton,Standard
+P0106,Provider Group 106,Primary Care,Collin,Standard
+P0107,Provider Group 107,Primary Care,Dallas,Preferred
+P0108,Provider Group 108,Primary Care,Harris,Out-of-Network
+P0109,Provider Group 109,Pulmonology,El Paso,Preferred
+P0110,Provider Group 110,Endocrinology,Denton,Out-of-Network
+P0111,Provider Group 111,Pulmonology,Harris,Preferred
+P0112,Provider Group 112,Primary Care,Collin,Preferred
+P0113,Provider Group 113,Endocrinology,Tarrant,Standard
+P0114,Provider Group 114,Pulmonology,Tarrant,Standard
+P0115,Provider Group 115,Primary Care,El Paso,Standard
+P0116,Provider Group 116,Nephrology,Travis,Preferred
+P0117,Provider Group 117,Pulmonology,Dallas,Standard
+P0118,Provider Group 118,Nephrology,Bexar,Standard
+P0119,Provider Group 119,Pulmonology,Bexar,Standard
+P0120,Provider Group 120,Endocrinology,Travis,Out-of-Network
